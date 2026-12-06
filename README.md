@@ -1,5 +1,7 @@
 # Spring Boot Learn 🌱
 
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Spring Boot Learn banner"/></p>
+
 > My Spring Boot learning projects, from first `@RestController` to JPA mappings and dynamic queries.
 
 ![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)
